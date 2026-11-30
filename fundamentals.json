@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T09:09:39+00:00",
+ "generatedAt": "2026-11-30T10:15:27+00:00",
  "model": "openai/gpt-oss-120b",
  "companies": {
   "ABL": {
@@ -1027,7 +1027,7 @@
    "assets": 83423108000,
    "liabilities": 27189195000,
    "currentAssets": null,
-   "currentLiabilities": null,
+   "currentLiabilities": 18199920000,
    "borrowings": 21216162000.0,
    "cash": 12386587000,
    "warnings": [],
@@ -1554,7 +1554,11 @@
    "currentLiabilities": 11121184000,
    "borrowings": null,
    "cash": null,
-   "warnings": [],
+   "warnings": [
+    "borrowing line - not found in the statement",
+    "borrowing line - not found in the statement",
+    "borrowing line - not found in the statement"
+   ],
    "source": {
     "title": "Transmission of Annual Report for the year ended 30 June 2026",
     "url": "https://dps.psx.com.pk/download/document/281695.pdf",
@@ -2127,10 +2131,10 @@
   "HCAR": {
    "reason": "balance sheet page not found",
    "report": {
-    "kind": "annual",
-    "date": "2026-06-08",
-    "title": "Transmission of Annual Report for the Year Ended March 31, 2026",
-    "url": "https://dps.psx.com.pk/download/document/278279.pdf"
+    "kind": "quarterly",
+    "date": "2026-07-30",
+    "title": "Transmission of Quarterly Report for the Period Ended June 30, 2026",
+    "url": "https://dps.psx.com.pk/download/document/280539.pdf"
    }
   },
   "HGFA": {
@@ -2153,7 +2157,7 @@
     "unit": 1,
     "is_bank": false,
     "total_equity": null,
-    "total_assets": "7,346,636,687",
+    "total_assets": null,
     "total_liabilities": "3,205,076,200",
     "current_assets": null,
     "current_liabilities": null,
@@ -2187,6 +2191,9 @@
     "url": "https://dps.psx.com.pk/download/document/284177.pdf"
    }
   },
+  "NOVENTRA": {
+   "reason": "no full report listed on PSX"
+  },
   "POWER": {
    "reason": "missing equity or total assets",
    "report": {
@@ -2219,25 +2226,30 @@
    "reason": "missing equity or total assets",
    "report": {
     "kind": "quarterly",
-    "date": "2026-04-30",
-    "title": "Transmission of Quarterly Report for the Period Ended 31 March 2026",
-    "url": "https://dps.psx.com.pk/download/document/276136.pdf"
+    "date": "2026-11-30",
+    "title": "Transmission of Quarterly Report for the Period Ended 30 September 2026",
+    "url": "https://dps.psx.com.pk/download/document/290308.pdf"
    },
    "pages": [
-    7
+    8
    ],
    "model": {
     "statement": "standalone",
-    "period_end": "2026-03-31",
+    "period_end": "2026-09-30",
     "unit": 1000,
     "is_bank": false,
     "total_equity": null,
-    "total_assets": "1,172,508,341",
+    "total_assets": "1,195,617,478",
     "total_liabilities": null,
-    "current_assets": "908,995,481",
+    "current_assets": "908,511,423",
     "current_liabilities": null,
-    "borrowing_lines": [],
-    "cash": "1,000,466"
+    "borrowing_lines": [
+     {
+      "label": "Long term loans",
+      "amount": "349,035"
+     }
+    ],
+    "cash": "420,709"
    }
   },
   "THCCL": {
