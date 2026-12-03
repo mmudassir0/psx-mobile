@@ -1,0 +1,37 @@
+20 companies, 19 already done
+BFAGRO: 0 notices, 0 understood, 0 dividends, fv 10, 2s
+done this run: 1, left: 0
+20 companies, 19 already done
+BIPL: 88 notices, 3 understood, 7 dividends, fv 10, 113s
+done this run: 1, left: 0
+19 companies, 18 already done
+DSIL: 61 notices, 9 understood, 0 dividends, fv 10, 57s
+done this run: 1, left: 0
+19 companies, 18 already done
+SNBL: 48 notices, 14 understood, 10 dividends, fv 10, 54s
+done this run: 1, left: 0
+19 companies, 18 already done
+TPLT: 52 notices, 0 understood, 0 dividends, fv 10, 26s
+done this run: 1, left: 0
+19 companies, 18 already done
+BECO: 31 notices, 14 understood, 1 dividends, fv 10, 45s
+done this run: 1, left: 0
+19 companies, 17 already done
+BFBIO: 2 notices, 0 understood, 0 dividends, fv 10, 5s
+BERG: 86 notices, 14 understood, 8 dividends, fv 10, 97s
+done this run: 2, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 17 already done
+BIFO: 62 notices, 11 understood, 12 dividends, fv 10, 97s
+SBL: 105 notices, 32 understood, 2 dividends, fv 10, 52s
+done this run: 2, left: 0
+19 companies, 18 already done
+NOVENTRA: 0 notices, 0 understood, 0 dividends, fv 10, 4s
+done this run: 1, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 17 already done
+AVN: 177 notices, 32 understood, 7 dividends, fv 10, 128s
+BBFL: 8 notices, 2 understood, 0 dividends, fv 10, 10s
+done this run: 2, left: 0
