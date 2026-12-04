@@ -1,0 +1,21 @@
+561 stocks saved
+KSE100: 100 members
+KMI30: 30 members
+refreshing 256 stocks
+latest trading day 2026-12-04; 0 failed, 0 from saved copies
+KMI-30: none
+breadth 46% (weak: watch only)
+published All shares to ntfy: 200
+published KSE-100 to ntfy: 200
+published KMI-30 to ntfy: 200
+KSE100: Sideways for 68 days
+KMI30: Sideways for 67 days
+ALLSHR: Sideways for 67 days
+mood 24 (Extreme fear) from 971 days
+dividend calendar: 0 upcoming from 256 stocks
+results season: 132 rows from 103 companies
+long-term list 2026-12: 10 stocks; today 10 pass of 129 valued, 27 only below trend
+news: 81 kept of 176, 16 name a company
+economy: policy 12, 12m T-bill 12.524, USD 276.3531, CPI 9.7 (2026-11), petrol 313
+sectors: MODARABAS 44.9%, INV. BANKS / INV. COS. / SECURITIES COS. 14.5%, TRANSPORT 10.4% … REFINERY -6.7%, MISCELLANEOUS -14.3%
+published market report to ntfy: 200
