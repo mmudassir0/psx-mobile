@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T02:22:44+00:00",
+ "generatedAt": "2026-12-05T09:29:52+00:00",
  "model": "openai/gpt-oss-120b",
  "companies": {
   "ABL": {
@@ -298,7 +298,7 @@
   },
   "BOP": {
    "periodEnd": "2026-06-30",
-   "statement": "standalone",
+   "statement": "consolidated",
    "isBank": true,
    "equity": 26342047000,
    "assets": 313619321000,
@@ -1936,7 +1936,7 @@
    "liabilities": 4390045000,
    "currentAssets": 14844098000,
    "currentLiabilities": 3432539000,
-   "borrowings": 204209000.0,
+   "borrowings": 452903000.0,
    "cash": 2210875000,
    "warnings": [],
    "source": {
@@ -2110,7 +2110,7 @@
  },
  "failures": {
   "AHCL": {
-   "reason": "total_equity 20,469.17 not found in the statement; total_assets 23,814.06 not found in the statement; current_assets 5,821.92 not found in the statement; current_liabilities 2,813.73 not found in the statement; missing equity or total assets",
+   "reason": "total_equity 23,833.72 not found in the statement; total_assets 26,063.82 not found in the statement; current_assets 6,729.57 not found in the statement; current_liabilities 2,097.37 not found in the statement; missing equity or total assets",
    "report": {
     "kind": "annual",
     "date": "2026-10-07",
@@ -2125,11 +2125,11 @@
     "period_end": "2023-06-30",
     "unit": 1000000,
     "is_bank": false,
-    "total_equity": "20,469.17",
-    "total_assets": "23,814.06",
+    "total_equity": "23,833.72",
+    "total_assets": "26,063.82",
     "total_liabilities": null,
-    "current_assets": "5,821.92",
-    "current_liabilities": "2,813.73",
+    "current_assets": "6,729.57",
+    "current_liabilities": "2,097.37",
     "borrowing_lines": [],
     "cash": null
    }
@@ -2175,7 +2175,7 @@
     "unit": 1,
     "is_bank": false,
     "total_equity": null,
-    "total_assets": "7,346,636,687",
+    "total_assets": "5,236,016,787",
     "total_liabilities": "3,205,076,200",
     "current_assets": null,
     "current_liabilities": null,
@@ -2258,12 +2258,7 @@
     "total_liabilities": null,
     "current_assets": "908,511,423",
     "current_liabilities": null,
-    "borrowing_lines": [
-     {
-      "label": "Long term loans",
-      "amount": "349,035"
-     }
-    ],
+    "borrowing_lines": [],
     "cash": "420,709"
    }
   },
