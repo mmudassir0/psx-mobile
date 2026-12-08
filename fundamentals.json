@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T10:13:02+00:00",
+ "generatedAt": "2026-12-08T12:15:11+00:00",
  "model": "openai/gpt-oss-120b",
  "companies": {
   "ABL": {
@@ -305,7 +305,7 @@
    "liabilities": 287277274000,
    "currentAssets": null,
    "currentLiabilities": null,
-   "borrowings": 11592215000.0,
+   "borrowings": 1636030000.0,
    "cash": 12411772000,
    "warnings": [
     "ignored non-borrowing line 'Bills payable'"
@@ -2121,7 +2121,7 @@
     71
    ],
    "model": {
-    "statement": "standalone",
+    "statement": "consolidated",
     "period_end": "2023-06-30",
     "unit": 1000000,
     "is_bank": false,
@@ -2258,12 +2258,7 @@
     "total_liabilities": null,
     "current_assets": "908,511,423",
     "current_liabilities": null,
-    "borrowing_lines": [
-     {
-      "label": "Long term loans",
-      "amount": "349,035"
-     }
-    ],
+    "borrowing_lines": [],
     "cash": "420,709"
    }
   },
