@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T15:44:48+00:00",
+ "generatedAt": "2026-12-11T16:48:51+00:00",
  "model": "openai/gpt-oss-120b",
  "companies": {
   "ABL": {
@@ -714,7 +714,9 @@
    "currentLiabilities": 13597235498,
    "borrowings": null,
    "cash": 5703803932,
-   "warnings": [],
+   "warnings": [
+    "total_liabilities 15,745,880,617 not found in the statement"
+   ],
    "source": {
     "title": "Transmission of Annual Report for the Year Ended June 30, 2026",
     "url": "https://dps.psx.com.pk/download/document/285037.pdf",
@@ -1026,8 +1028,8 @@
    "equity": 56233913000,
    "assets": 83423108000,
    "liabilities": 27189195000,
-   "currentAssets": 49575713000,
-   "currentLiabilities": 18199920000,
+   "currentAssets": null,
+   "currentLiabilities": null,
    "borrowings": 21216162000.0,
    "cash": 12386587000,
    "warnings": [],
@@ -2122,7 +2124,7 @@
    ],
    "model": {
     "statement": "standalone",
-    "period_end": "2023-06-30",
+    "period_end": "2023-12-31",
     "unit": 1000000,
     "is_bank": false,
     "total_equity": "20,469.17",
@@ -2176,13 +2178,13 @@
     "is_bank": false,
     "total_equity": null,
     "total_assets": "7,346,636,687",
-    "total_liabilities": "3,205,076,200",
+    "total_liabilities": "3,203,375,236",
     "current_assets": null,
     "current_liabilities": null,
     "borrowing_lines": [
      {
       "label": "Long term loan",
-      "amount": "233,937,365"
+      "amount": "6,319,789"
      }
     ],
     "cash": "448,643,385"
@@ -2211,6 +2213,31 @@
   },
   "NOVENTRA": {
    "reason": "no full report listed on PSX"
+  },
+  "PIOC": {
+   "reason": "missing equity or total assets",
+   "report": {
+    "kind": "annual",
+    "date": "2026-08-25",
+    "title": "Transmission of Annual Report for the year ended 30 June 2026",
+    "url": "https://dps.psx.com.pk/download/document/281695.pdf"
+   },
+   "pages": [
+    148
+   ],
+   "model": {
+    "statement": "standalone",
+    "period_end": "2026-06-30",
+    "unit": 1000,
+    "is_bank": false,
+    "total_equity": "49,522,014",
+    "total_assets": null,
+    "total_liabilities": "29,915,588",
+    "current_assets": null,
+    "current_liabilities": "11,121,184",
+    "borrowing_lines": [],
+    "cash": null
+   }
   },
   "POWER": {
    "reason": "missing equity or total assets",
@@ -2258,12 +2285,7 @@
     "total_liabilities": null,
     "current_assets": "908,511,423",
     "current_liabilities": null,
-    "borrowing_lines": [
-     {
-      "label": "Long term loans",
-      "amount": "349,035"
-     }
-    ],
+    "borrowing_lines": [],
     "cash": "420,709"
    }
   },
