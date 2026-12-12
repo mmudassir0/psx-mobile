@@ -1,0 +1,20 @@
+561 stocks saved
+KSE100: 100 members
+KMI30: 30 members
+refreshing 259 stocks
+latest trading day 2026-12-11; 0 failed, 1 from saved copies
+breadth 42% (weak: watch only)
+published All shares to ntfy: 200
+published KSE-100 to ntfy: 200
+published KMI-30 to ntfy: 200
+KSE100: Sideways for 73 days
+KMI30: Uptrend for 9 days
+ALLSHR: Sideways for 72 days
+mood 24 (Extreme fear) from 971 days
+dividend calendar: 0 upcoming from 258 stocks
+results season: 131 rows from 102 companies
+long-term list 2026-12: 10 stocks; today 10 pass of 126 valued, 27 only below trend
+news: 64 kept of 159, 7 name a company
+economy: policy 12, 12m T-bill 12.64, USD 276.2646, CPI 9.7 (2026-11), petrol 313
+sectors: MODARABAS 31.5%, INSURANCE 17.9%, TRANSPORT 4.6% … INV. BANKS / INV. COS. / SECURITIES COS. -9.4%, MISCELLANEOUS -31.6%
+published market report to ntfy: 200
