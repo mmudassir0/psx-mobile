@@ -1,0 +1,21 @@
+561 stocks saved
+KSE100: 100 members
+KMI30: 30 members
+refreshing 267 stocks
+latest trading day 2026-12-18; 0 failed, 0 from saved copies
+KMI-30: none
+breadth 34% (weak: watch only)
+published All shares to ntfy: 200
+published KSE-100 to ntfy: 200
+published KMI-30 to ntfy: 200
+KSE100: Sideways for 78 days
+KMI30: Sideways for 5 days
+ALLSHR: Sideways for 77 days
+mood 23 (Extreme fear) from 971 days
+dividend calendar: 0 upcoming from 267 stocks
+results season: 136 rows from 102 companies
+long-term list 2026-12: 10 stocks; today 7 pass of 128 valued, 32 only below trend
+news: 85 kept of 178, 12 name a company
+economy: policy 12, 12m T-bill 12.64, USD 276.1709, CPI 9.7 (2026-11), petrol 301
+sectors: LEATHER & TANNERIES 36.1%, TEXTILE SPINNING 6.1%, INSURANCE 2.3% … PROPERTY -14.0%, MISCELLANEOUS -29.8%
+published market report to ntfy: 200
