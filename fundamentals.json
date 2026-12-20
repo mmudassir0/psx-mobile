@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T06:37:42+00:00",
+ "generatedAt": "2026-12-20T06:45:37+00:00",
  "model": "openai/gpt-oss-120b",
  "companies": {
   "ABL": {
@@ -307,7 +307,9 @@
    "currentLiabilities": null,
    "borrowings": 1636030000.0,
    "cash": 12411772000,
-   "warnings": [],
+   "warnings": [
+    "ignored non-borrowing line 'Bills payable'"
+   ],
    "source": {
     "title": "Transmission of Quarterly Financial Statements for the Period Ended 2026-06-30",
     "url": "https://dps.psx.com.pk/download/document/281937.pdf",
@@ -1526,8 +1528,8 @@
    "equity": 18837126000,
    "assets": 30816719000,
    "liabilities": 11979593000,
-   "currentAssets": 10103795000,
-   "currentLiabilities": 9598437000,
+   "currentAssets": null,
+   "currentLiabilities": null,
    "borrowings": 3496378000.0,
    "cash": 1282231000,
    "warnings": [],
@@ -2181,10 +2183,6 @@
      {
       "label": "Long term loan",
       "amount": "233,937,365"
-     },
-     {
-      "label": "Long term loan",
-      "amount": "6,319,789"
      }
     ],
     "cash": "448,643,385"
@@ -2213,6 +2211,9 @@
   },
   "NOVENTRA": {
    "reason": "no full report listed on PSX"
+  },
+  "PIOC": {
+   "reason": "error: model HTTP 400: '{\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\\n'"
   },
   "POWER": {
    "reason": "missing equity or total assets",
