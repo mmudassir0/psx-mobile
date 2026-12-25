@@ -1,0 +1,20 @@
+561 stocks saved
+KSE100: 100 members
+KMI30: 30 members
+refreshing 269 stocks
+latest trading day 2026-12-24; 0 failed, 146 from saved copies (STALE)
+KMI-30: none
+breadth 30% (weak: watch only)
+published All shares to ntfy: 200
+published KSE-100 to ntfy: 200
+published KMI-30 to ntfy: 200
+KSE100: no data
+KMI30: no data
+ALLSHR: no data
+dividend calendar: 0 upcoming from 269 stocks
+results season: 128 rows from 102 companies
+long-term list 2026-12: 10 stocks; today 5 pass of 130 valued, 35 only below trend
+news: 0 kept of 153, 0 name a company
+economy: policy 12, 12m T-bill 12.8999, USD 276.1124, CPI 9.7 (2026-11), petrol 305
+sectors: LEATHER & TANNERIES 12.8%, TEXTILE SPINNING 8.5%, FERTILIZER -0.3% … MODARABAS -19.5%, MISCELLANEOUS -19.8%
+published market report to ntfy: 200
