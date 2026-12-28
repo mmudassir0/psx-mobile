@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:38:25+00:00",
+ "generatedAt": "2026-12-28T08:34:54+00:00",
  "model": "openai/gpt-oss-120b",
  "companies": {
   "ABL": {
@@ -305,11 +305,9 @@
    "liabilities": 287277274000,
    "currentAssets": null,
    "currentLiabilities": null,
-   "borrowings": 11592215000.0,
+   "borrowings": 1636030000.0,
    "cash": 12411772000,
-   "warnings": [
-    "ignored non-borrowing line 'Bills payable'"
-   ],
+   "warnings": [],
    "source": {
     "title": "Transmission of Quarterly Financial Statements for the Period Ended 2026-06-30",
     "url": "https://dps.psx.com.pk/download/document/281937.pdf",
@@ -576,7 +574,7 @@
    "liabilities": 78114887000,
    "currentAssets": 36824306000,
    "currentLiabilities": 41241965000,
-   "borrowings": 20109501000.0,
+   "borrowings": 35436976000.0,
    "cash": 3682443000,
    "warnings": [],
    "source": {
@@ -1026,7 +1024,7 @@
    "equity": 56233913000,
    "assets": 83423108000,
    "liabilities": 27189195000,
-   "currentAssets": 49575713000,
+   "currentAssets": null,
    "currentLiabilities": 18199920000,
    "borrowings": 21216162000.0,
    "cash": 12386587000,
@@ -1936,7 +1934,7 @@
    "liabilities": 4390045000,
    "currentAssets": 14844098000,
    "currentLiabilities": 3432539000,
-   "borrowings": 204209000.0,
+   "borrowings": 452903000.0,
    "cash": 2210875000,
    "warnings": [],
    "source": {
@@ -2121,7 +2119,7 @@
     71
    ],
    "model": {
-    "statement": "standalone",
+    "statement": "consolidated",
     "period_end": "2023-12-31",
     "unit": 1000000,
     "is_bank": false,
@@ -2175,7 +2173,7 @@
     "unit": 1,
     "is_bank": false,
     "total_equity": null,
-    "total_assets": "5,236,016,787",
+    "total_assets": null,
     "total_liabilities": "3,205,076,200",
     "current_assets": null,
     "current_liabilities": null,
@@ -2212,6 +2210,65 @@
   "NOVENTRA": {
    "reason": "no full report listed on PSX"
   },
+  "PIBTL": {
+   "reason": "missing equity or total assets",
+   "report": {
+    "kind": "annual",
+    "date": "2026-10-06",
+    "title": "Transmission of Annual Report for the Year Ended June 30, 2026",
+    "url": "https://dps.psx.com.pk/download/document/284760.pdf"
+   },
+   "pages": [
+    42
+   ],
+   "model": {
+    "statement": "standalone",
+    "period_end": "2026-06-30",
+    "unit": 1000,
+    "is_bank": false,
+    "total_equity": null,
+    "total_assets": "30,816,719",
+    "total_liabilities": null,
+    "current_assets": null,
+    "current_liabilities": "9,598,437",
+    "borrowing_lines": [
+     {
+      "label": "Long term financing - secured",
+      "amount": "2,315,578"
+     },
+     {
+      "label": "Current maturity of long term financing - secured",
+      "amount": "1,180,800"
+     }
+    ],
+    "cash": "1,282,231"
+   }
+  },
+  "PIOC": {
+   "reason": "missing equity or total assets",
+   "report": {
+    "kind": "annual",
+    "date": "2026-08-25",
+    "title": "Transmission of Annual Report for the year ended 30 June 2026",
+    "url": "https://dps.psx.com.pk/download/document/281695.pdf"
+   },
+   "pages": [
+    148
+   ],
+   "model": {
+    "statement": "standalone",
+    "period_end": "2026-06-30",
+    "unit": 1000,
+    "is_bank": false,
+    "total_equity": "49,522,014",
+    "total_assets": null,
+    "total_liabilities": "29,915,588",
+    "current_assets": null,
+    "current_liabilities": "11,121,184",
+    "borrowing_lines": [],
+    "cash": null
+   }
+  },
   "POWER": {
    "reason": "missing equity or total assets",
    "report": {
@@ -2224,7 +2281,7 @@
     166
    ],
    "model": {
-    "statement": "consolidated",
+    "statement": "standalone",
     "period_end": "2026-06-30",
     "unit": 1000,
     "is_bank": false,
@@ -2258,12 +2315,7 @@
     "total_liabilities": null,
     "current_assets": "908,511,423",
     "current_liabilities": null,
-    "borrowing_lines": [
-     {
-      "label": "Long term loans",
-      "amount": "349,035"
-     }
-    ],
+    "borrowing_lines": [],
     "cash": "420,709"
    }
   },
