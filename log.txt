@@ -1,0 +1,21 @@
+561 stocks saved
+KSE100: 100 members
+KMI30: 30 members
+refreshing 264 stocks
+latest trading day 2027-01-01; 0 failed, 0 from saved copies
+KMI-30: none
+breadth 32% (weak: watch only)
+published All shares to ntfy: 200
+published KSE-100 to ntfy: 200
+published KMI-30 to ntfy: 200
+KSE100: no data
+KMI30: no data
+ALLSHR: no data
+dividend calendar: 0 upcoming from 264 stocks
+results season: 123 rows from 102 companies
+long-term list 2027-01: 5 stocks; today 5 pass of 129 valued, 33 only below trend
+news: 0 kept of 156, 0 name a company
+policy rate history: fetch failed
+economy: policy 12, 12m T-bill 12.8999, USD 276.0531, CPI 10 (2026-12), petrol 308
+sectors: LEATHER & TANNERIES 26.7%, TEXTILE SPINNING 6.2%, INSURANCE -0.1% … PROPERTY -17.0%, MODARABAS -31.6%
+published market report to ntfy: 200
