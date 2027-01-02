@@ -1,0 +1,29 @@
+20 companies, 20 already done
+done this run: 0, left: 0
+20 companies, 20 already done
+done this run: 0, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 18 already done
+OBOY: 29 notices, 12 understood, 0 dividends, fv 10, 31s
+done this run: 1, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+KMIALLSHR: No connection to PSX
+KMI30: No connection to PSX
+KSE100: No connection to PSX
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 18 already done
+CSIL: 110 notices, 30 understood, 0 dividends, fv 10, 103s
+done this run: 1, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
+19 companies, 19 already done
+done this run: 0, left: 0
